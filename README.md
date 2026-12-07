@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @TaThanh200320
 - 👀 I’m interested in CV, Fullstacks web dev, DevOps
-- 🌱 I’m currently working in the field of CV, Fullstacks Web Dev
-- 🖥️ SCADA/EMS Engineer at EVN-NSO/NSMO
+- 🌱 I’m currently working in the field of SCADA/EMS
+- 🖥️ SCADA/EMS Engineer at NSO/NSMO ENV
 - 📫 How to reach me: tathanh200320@gmail.com
 
 <!---
